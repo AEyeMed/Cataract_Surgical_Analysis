@@ -1,0 +1,37 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# COCO8 dataset (first 8 images from COCO train2017) by Ultralytics
+# Documentation: https://docs.ultralytics.com/datasets/detect/coco8/
+# Example usage: yolo train data=coco8.yaml
+# parent
+# ├── ultralytics
+# └── datasets
+#     └── coco8  ← downloads here (1 MB)
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: /home/zack/Desktop/workspace/zhaoubuntu/Segmentation/cococonvert/inputs/Catract/yolo/ # dataset root dir
+train: images/train # train images (relative to 'path') 4 images
+val: images/val # val images (relative to 'path') 4 images
+test: # test images (optional)
+nc: 13
+# Classes
+
+names:
+  0: Lens
+  1: Phacoemulsification Tip
+  2: Pupil
+  3: Cornea
+  4: Slit Knife
+  5: Gauge
+  6: Lens Injector
+  7: Incision Knife
+  8: Katena Forceps
+  9: Capsulorhexis Forceps
+  10: Capsulorhexis Cystotome
+  11: Spatula
+  12: Irrigation-Aspiration
+
+
+
+
+# Download script/URL (optional)
+# download: https://ultralytics.com/assets/coco8.zip
